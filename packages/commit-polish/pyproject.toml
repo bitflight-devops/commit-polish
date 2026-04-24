@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "AI-powered git commit message rewriter using local LLMs via LiteLLM"
 requires-python = ">=3.13"
 dependencies = [
-    "litellm>=1.0.0",
+    "litellm>=1.83.7",
     "tomlkit>=0.12.0",
     "typer>=0.9.0",
     "rich>=13.0.0",
